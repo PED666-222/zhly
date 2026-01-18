@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "ad400.h": "c",
+        "stdbool.h": "c",
+        "nanomodbus.h": "c",
+        "rdea_app.h": "c",
+        "ulog.h": "c"
+    },
+    "cmake.sourceDirectory": "/home/pnd/xiuos/APP_Framework/Applications/rdae_app_zhly/ulog"
+}
